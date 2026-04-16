@@ -1,0 +1,19 @@
+header {
+  color: red;
+  width: 100%;
+  height: 60px;
+}
+header img {
+  width: 50px;
+}
+header nav {
+  display: contents;
+}
+@keyframes bob {}
+
+.sek1 {
+  width: 100%;
+}
+.sek2 {
+  width: 100%;
+}/*# sourceMappingURL=style.css.map */
